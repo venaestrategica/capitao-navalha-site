@@ -8,3 +8,8 @@ Cópia estática da página https://www.capitaonavalhabarbearia.com.br/clube (or
 - `vercel.json` / `netlify.toml` – fazem `/clube` abrir a página
 
 Rodar localmente: `python3 -m http.server 8080` e abrir http://localhost:8080/clube
+
+## Landing page Gentlemens
+
+`gentlemens/index.html` – landing page simples (serviços, planos, diferenciais, depoimentos, contato). Arquivo único, sem dependências. Troque o número em `const WHATSAPP`, endereço, preços e depoimentos.
+Abre em `/gentlemens/`.
